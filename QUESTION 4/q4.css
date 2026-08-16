@@ -1,0 +1,62 @@
+/* Apply box-sizing to all elements */
+* {
+    box-sizing: border-box;
+}
+/* Page styling */
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background-color: #eef2ff;
+}
+/* Main container */
+.container {
+    max-width: 500px;
+    margin: auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #ccc;
+}
+/* Heading */
+h1 {
+    text-align: center;
+    color: #2563eb;
+}
+/* Labels */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+/* Input fields */
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+/* Button */
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+/* Button hover */
+button:hover {
+    background-color: #1e40af;
+}
+/* Result */
+#result {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #eff6ff;
+    border-radius: 8px;
+    line-height: 1.8;
+}

@@ -1,0 +1,73 @@
+/* Universal selector */
+* {
+    box-sizing: border-box;
+}
+/* Body */
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+}
+/* Main container */
+.container {
+    max-width: 650px;
+    margin: auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #ccc;
+}
+/* Main heading */
+h1 {
+    text-align: center;
+    color: #15803d;
+}
+/* Product box */
+.product {
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+/* Product heading */
+.product h2 {
+    margin-top: 0;
+    color: #15803d;
+}
+/* Labels */
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+/* Input fields */
+input {
+    width: 100%;
+    padding: 9px;
+    margin-top: 5px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+/* Generate button */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #15803d;
+    color: white;
+    cursor: pointer;
+}
+/* Button hover */
+button:hover {
+    background-color: #166534;
+}
+/* Bill */
+#bill {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f0fdf4;
+    border-radius: 8px;
+    line-height: 1.8;
+}

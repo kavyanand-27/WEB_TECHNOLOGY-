@@ -1,0 +1,124 @@
+/* Universal selector */
+* {
+    box-sizing: border-box;
+}
+/* Element selector */
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+}
+/* Class selector */
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: auto;
+    /* CSS Box Model */
+    padding: 25px;
+    border: 2px solid #d1d5db;
+    margin-top: 20px;
+    background-color: white;
+    border-radius: 12px;
+}
+/* Header */
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #2563eb;
+    color: white;
+    border-radius: 8px;
+}
+/* Image */
+.image-section {
+    text-align: center;
+    margin: 20px 0;
+}
+.image-section img {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 10px;
+}
+/* Heading */
+h2 {
+    color: #2563eb;
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 5px;
+}
+/* Labels */
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+/* Attribute selectors */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+input[type="number"],
+input[type="file"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+/* Pseudo-class selector */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #2563eb;
+    outline: none;
+}
+/* Radio buttons and checkboxes */
+.options {
+    margin: 10px 0;
+    line-height: 30px;
+}
+.options input {
+    width: auto;
+}
+/* Media elements */
+audio,
+video {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 10px;
+}
+/* Buttons */
+.buttons {
+    text-align: center;
+    margin-top: 25px;
+}
+button {
+    padding: 12px 25px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+/* Hover effect */
+button:hover {
+    background-color: #1e40af;
+}
+/* Responsive design */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    .container {
+        width: 100%;
+        padding: 15px;
+    }
+    header h1 {
+        font-size: 24px;
+    }
+    button {
+        width: 100%;
+    }
+}

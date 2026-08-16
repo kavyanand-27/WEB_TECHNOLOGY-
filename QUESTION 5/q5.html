@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Supermarket Billing System</title>
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="q5.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Supermarket Billing System</h1>
+        <form id="billForm">
+            <!-- Product 1 -->
+            <div class="product">
+                <h2>Product 1</h2>
+                <label for="name1">
+                    Product Name
+                </label>
+                <input type="text"
+                       id="name1"
+                       required>
+                <label for="qty1">
+                    Quantity
+                </label>
+                <input type="number"
+                       id="qty1"
+                       min="1"
+                       required>
+                <label for="price1">
+                    Unit Price
+                </label>
+                <input type="number"
+                       id="price1"
+                       min="0"
+                       required>
+            </div>
+            <!-- Product 2 -->
+            <div class="product">
+                <h2>Product 2</h2>
+                <label for="name2">
+                    Product Name
+                </label>
+                <input type="text"
+                       id="name2"
+                       required>
+                <label for="qty2">
+                    Quantity
+                </label>
+                <input type="number"
+                       id="qty2"
+                       min="1"
+                       required>
+                <label for="price2">
+                    Unit Price
+                </label>
+                <input type="number"
+                       id="price2"
+                       min="0"
+                       required>
+            </div>
+            <!-- Product 3 -->
+            <div class="product">
+                <h2>Product 3</h2>
+                <label for="name3">
+                    Product Name
+                </label>
+                <input type="text"
+                       id="name3"
+                       required>
+                <label for="qty3">
+                    Quantity
+                </label>
+                <input type="number"
+                       id="qty3"
+                       min="1"
+                       required>
+                <label for="price3">
+                    Unit Price
+                </label>
+                <input type="number"
+                       id="price3"
+                       min="0"
+                       required>
+            </div>
+            <button type="submit">
+                Generate Bill
+            </button>
+        </form>
+        <!-- Bill output -->
+        <div id="bill"></div>
+    </div>
+    <!-- External JavaScript file -->
+    <script src="q5.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+/* Universal selector */
+* {
+    box-sizing: border-box;
+}
+/* Page */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    color: #222;
+}
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 7%;
+    background-color: white;
+    border-bottom: 2px solid #ddd;
+}
+/* Text effect */
+.navbar h1 {
+    margin: 0;
+    text-shadow: 2px 2px 4px #aaa;
+}
+/* Navigation links */
+nav a {
+    text-decoration: none;
+    color: #222;
+    margin-left: 20px;
+    font-weight: bold;
+}
+/* Hover effect */
+nav a:hover {
+    text-decoration: underline;
+}
+/* Hero */
+.hero {
+    min-height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* Background */
+    background: linear-gradient(
+        120deg,
+        #e0c3fc,
+        #8ec5fc
+    );
+    padding: 50px;
+}
+/* Animated heading */
+.hero h2 {
+    font-size: 42px;
+    text-shadow: 3px 3px 5px #999;
+    animation: slideDown 1.5s ease;
+}
+.hero p {
+    font-size: 18px;
+}
+/* Button */
+button {
+    padding: 12px 25px;
+    border: 2px solid #222;
+    border-radius: 25px;
+    background-color: #222;
+    color: white;
+    cursor: pointer;
+}
+button:hover {
+    transform: scale(1.05);
+}
+/* Product section */
+.products {
+    padding: 40px 7%;
+    text-align: center;
+}
+/* Multiple column layout */
+.product-container {
+    display: grid;
+    grid-template-columns:
+        repeat(3, 1fr);
+    gap: 25px;
+}
+/* Product card */
+.product-card {
+    background-color: white;
+    padding: 25px;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #ccc;
+    transition: transform 0.3s;
+}
+/* Card animation on hover */
+.product-card:hover {
+    transform: translateY(-10px);
+}
+/* Product image */
+.product-image {
+    font-size: 70px;
+    padding: 20px;
+    background-color: #f1f1f1;
+    border-radius: 10px;
+}
+/* Offer */
+.offer {
+    margin: 30px 7%;
+    padding: 40px;
+    text-align: center;
+    border: 3px dashed #222;
+    border-radius: 15px;
+    background-color: #fff3cd;
+}
+/* Footer */
+footer {
+    padding: 20px;
+    text-align: center;
+    background-color: #222;
+    color: white;
+}
+/* CSS Animation */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* Responsive design */
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+    }
+    nav {
+        margin-top: 15px;
+    }
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+    .hero h2 {
+        font-size: 30px;
+    }
+}
